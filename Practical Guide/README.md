@@ -3,12 +3,27 @@
 ## Cisco Packet Tracer Practical Sessions
 
 
-<p align="center">
-  <img src="https://img.shields.io/badge/University-Open%20University%20of%20Sri%20Lanka-blue" />
-  <img src="https://img.shields.io/badge/Subject-COU4305-orange" />
-  <img src="https://img.shields.io/badge/Tool-Cisco%20Packet%20Tracer-green" />
-  <img src="https://img.shields.io/badge/Level-Undergraduate-purple" />
+
+<div align="center">
+
+# 🌐 COU4305 | Computer Networks and Security
+
+### Cisco Packet Tracer Practical Portfolio
+
+<p>
+  <img src="https://img.shields.io/badge/University-Open%20University%20of%20Sri%20Lanka-0A66C2?style=for-the-badge&logo=academia&logoColor=white" />
 </p>
+
+<p>
+  <img src="https://img.shields.io/badge/COURSE-COU4305-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TOOL-Cisco%20Packet%20Tracer-16A34A?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/LEVEL-Undergraduate-9333EA?style=for-the-badge" />
+</p>
+
+**Learning • Designing • Configuring • Troubleshooting**
+
+</div>
+
 
 ## 📌 About This Repository
 
