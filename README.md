@@ -2,7 +2,14 @@
 
 ## Cisco Packet Tracer Practical Sessions
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/University-Open%20University%20of%20Sri%20Lanka-blue](https://img.shields.io/badge/University-Open%20University%20of%20Sri%20Lanka-blue)" />   \<img src="[https://img.shields.io/badge/Subject-COU4305-orange](https://img.shields.io/badge/Subject-COU4305-orange)" />   \<img src="[https://img.shields.io/badge/Tool-Cisco%20Packet%20Tracer-green](https://img.shields.io/badge/Tool-Cisco%20Packet%20Tracer-green)" />   \<img src="[https://img.shields.io/badge/Level-Undergraduate-purple](https://img.shields.io/badge/Level-Undergraduate-purple)" /> \</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/University-Open%20University%20of%20Sri%20Lanka-blue" />
+  <img src="https://img.shields.io/badge/Subject-COU4305-orange" />
+  <img src="https://img.shields.io/badge/Tool-Cisco%20Packet%20Tracer-green" />
+  <img src="https://img.shields.io/badge/Level-Undergraduate-purple" />
+</p>
+
 
 ## 📌 About This Repository
 
